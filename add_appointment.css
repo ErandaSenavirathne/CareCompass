@@ -1,0 +1,174 @@
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #08233b;
+    padding: 15px 20px;
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Appointment Form */
+.appointment-container {
+    width: 50%;
+    max-width: 600px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #007BFF;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    width: 100%;
+}
+
+button {
+    padding: 10px;
+    background-color: #007BFF;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Footer */
+/* footer */
+footer {
+    background-color: #0a2a43;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 250px;
+}
+
+    .footer-section h2, .footer-section h3 {
+        color: #00b4d8;
+    }
+
+    .footer-section p, .footer-section ul {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+.quick-links ul {
+    display: inline-block;
+    justify-content: center;
+    gap: 4px;
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+    .quick-links ul li {
+        margin: 8px 0;
+    }
+
+        .quick-links ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+            .quick-links ul li a:hover {
+                color: #00b4d8;
+            }
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 5px;
+}
+
+    .social-icons img {
+        width: 30px;
+        transition: 0.3s;
+    }
+
+        .social-icons img:hover {
+            transform: scale(1.2);
+        }
+
+
+.footer-bottom {
+    background: #061a2b;
+    padding: 5px 0;
+    margin-top: 05px;
+}

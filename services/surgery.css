@@ -1,0 +1,207 @@
+﻿/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+header {
+    background-color: #0a2a43;
+    color: #fff;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.logo-title {
+    display: flex; /* Enables flexbox */
+    align-items: center; /* Aligns items vertically */
+    gap: 10px; /* Adds spacing between logo and text */
+}
+
+.logo {
+    width: 50px; /* Adjust logo width */
+    height: auto; /* Maintain aspect ratio */
+}
+
+h1 {
+    font-size: 1.8rem; /* Adjust text size */
+    margin: 0; /* Remove default margin */
+    white-space: nowrap; /* Prevents text from breaking */
+}
+
+    header nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+    }
+
+        header nav ul li {
+            margin-left: 20px;
+        }
+
+            header nav ul li a {
+                color: #fff;
+                text-decoration: none;
+                font-size: 16px;
+            }
+
+/* Intro Section */
+.surgery-intro {
+    background-color: #f4f4f4;
+    padding: 20px;
+    text-align: center;
+}
+
+    .surgery-intro .container {
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+/* Surgery Types Section */
+.surgery-types {
+    padding: 20px;
+    background-color: #fff;
+}
+
+    .surgery-types .container {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .surgery-types h3 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #007BFF;
+    }
+
+.surgery-card {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+    .surgery-card img {
+        width: 200px;
+        height: 150px;
+        object-fit: cover;
+    }
+
+    .surgery-card .details {
+        padding: 15px;
+    }
+
+    .surgery-card h4 {
+        margin: 0;
+        color: #007BFF;
+    }
+
+/* Contact Section */
+.contact-surgery {
+    text-align: center;
+    padding: 05px;
+    background-color: #0a2a43;
+    color: #fff;
+}
+
+    .contact-surgery .btn {
+        display: inline-block;
+        margin: 5px;
+        padding: 5px 10px;
+        color: #007BFF;
+        background-color: #fff;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+        .contact-surgery .btn:hover {
+            background-color: #ddd;
+        }
+
+/* footer */
+footer {
+    background-color: #0a2a43;
+    color: white;
+    padding: 10px 0;
+    text-align: center;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    margin: 10px;
+    min-width: 250px;
+}
+
+    .footer-section h2, .footer-section h3 {
+        color: #00b4d8;
+    }
+
+    .footer-section p, .footer-section ul {
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+.quick-links ul {
+    display: inline-block;
+    justify-content: center;
+    gap: 4px;
+}
+
+.quick-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+    .quick-links ul li {
+        margin: 8px 0;
+    }
+
+        .quick-links ul li a {
+            color: white;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+            .quick-links ul li a:hover {
+                color: #00b4d8;
+            }
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 5px;
+}
+
+    .social-icons img {
+        width: 30px;
+        transition: 0.3s;
+    }
+
+        .social-icons img:hover {
+            transform: scale(1.2);
+        }
+
+
+.footer-bottom {
+    background: #061a2b;
+    padding: 5px 0;
+    margin-top: 05px;
+}
